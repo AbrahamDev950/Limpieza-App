@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Color cuando el chip está SELECCIONADO (Verde) -->
+    <item android:color="#2E7D32" android:state_checked="true" />
+    <!-- Color cuando el chip NO está seleccionado (Blanco) -->
+    <item android:color="@android:color/white" />
+</selector>

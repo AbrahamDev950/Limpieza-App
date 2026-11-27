@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Limpieza</string>
+
+    <string-array name="opciones_unidad">
+        <item>Litro</item>
+        <item>Pieza</item>
+    </string-array>
+</resources>

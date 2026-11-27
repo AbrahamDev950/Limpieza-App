@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingHorizontal="24dp"
+    android:paddingTop="16dp"
+    >
+
+    <EditText
+        android:id="@+id/edtNombre"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nombre"
+        android:inputType="textCapSentences"
+        android:maxLines="1" />
+
+    <EditText
+        android:id="@+id/edtPrecio"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Precio de venta"
+        android:inputType="numberDecimal" />
+
+    <EditText
+        android:id="@+id/edtPrecioCompra"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Precio de compra"
+        android:inputType="numberDecimal" />
+
+    <EditText
+        android:id="@+id/edtExistencia"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Existencia"
+        android:inputType="numberDecimal" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Unidad de medida"
+        android:textColor="?android:attr/textColorSecondary"
+        android:textSize="12sp" />
+
+    <Spinner
+        android:id="@+id/spnUnidad"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="48dp"
+        android:entries="@array/opciones_unidad" />
+
+    <CheckBox
+        android:id="@+id/chkFraccionable"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Se vende por fracciones (litros, kilos...)" />
+</LinearLayout>
